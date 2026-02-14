@@ -329,3 +329,4 @@ This is a personal project for romantic purposes. Use it to express your love! �
 - Assets: `public/` folder
 
 **Remember**: The magic isn't in the code—it's in the personal touches you add! 💕
+# sauragaldonadodemomez
