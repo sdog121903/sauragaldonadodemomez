@@ -90,8 +90,8 @@ export default function SnakeGame() {
             localStorage.setItem('snakeHighScore', newScore.toString());
           }
 
-          // Show modal at score 38
-          if (newScore === 38 && !hasShownModal) {
+          // Show modal at score 20
+          if (newScore === 20 && !hasShownModal) {
             setShowModal(true);
             setHasShownModal(true);
           }
